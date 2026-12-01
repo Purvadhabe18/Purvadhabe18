@@ -55,18 +55,6 @@
 
 ---
 
-## 🔥 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Kubernetes Monitoring Utility | Cluster health and workload monitoring using Bash | Kubernetes, Linux, Bash |
-| AWS Cloud Labs | Cloud infrastructure and AWS service implementations | AWS, EC2, S3, IAM |
-| Terraform Projects | Infrastructure provisioning and automation | Terraform, AWS |
-| Container Projects | Building and managing containers | Docker, Podman |
-| Kubernetes Labs | Deployments, services and cluster management | Kubernetes, Linux |
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -85,10 +73,6 @@
 
 - Git & GitHub
 - GitHub Actions
-- CI/CD Pipeline Automation
-- Advanced Kubernetes
-- DevOps Automation
-- Cloud Infrastructure
 
 ---
 
